@@ -1,0 +1,24 @@
+# Tiranya Methyanie — Portfolio
+
+## Files
+- `index.html`: complete single-page portfolio content
+- `style.css`: responsive dark editorial design
+- `script.js`: mobile navigation, typing effect and scroll reveals
+- `images/profile.jpg`: profile image copied from the original portfolio
+
+## Run locally
+Open `index.html` in a browser. For a local development server, open this folder in VS Code and use Live Server.
+
+## Publish with GitHub Pages
+1. Replace the contents of your existing repository with these files and the `images` folder.
+2. Keep `index.html` in the repository root.
+3. In GitHub, open Settings → Pages.
+4. Choose Deploy from a branch, select `main` and `/(root)`, then Save.
+5. Wait for deployment and open the published Pages URL.
+
+## Before publishing
+- Check the profile photo and replace `images/profile.jpg` if you prefer another portrait.
+- Verify all contact/social links.
+- Review project descriptions and remove anything that does not accurately reflect your contribution.
+- Add a real CV link only if you have a CV PDF ready.
+- The contact section uses an email link; no non-functional contact form is included.
